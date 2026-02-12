@@ -155,19 +155,31 @@ export const Auratext = (): JSX.Element => {
                 <div className="flex items-center gap-2 mb-4">
                   <Label className="text-sm">Text Font</Label>
                 </div>
-                <div className="flex items-center gap-2">
-                  <Button variant="outline" size="icon" className="w-11 h-11">
-                    <BoldIcon className="w-5 h-5" />
-                  </Button>
-                  <Button variant="outline" size="icon" className="w-11 h-11">
-                    <ItalicIcon className="w-5 h-5" />
-                  </Button>
-                  <Button variant="outline" size="icon" className="w-11 h-11">
-                    <UnderlineIcon className="w-5 h-5" />
-                  </Button>
-                  <Button variant="outline" size="icon" className="w-11 h-11">
-                    <AlignLeftIcon className="w-5 h-5" />
-                  </Button>
+                <div className="flex items-center gap-4">
+                  <div className="flex items-center gap-2">
+                    <Button variant="outline" size="icon" className="w-11 h-11">
+                      <BoldIcon className="w-5 h-5" />
+                    </Button>
+                    <Button variant="outline" size="icon" className="w-11 h-11">
+                      <ItalicIcon className="w-5 h-5" />
+                    </Button>
+                    <Button variant="outline" size="icon" className="w-11 h-11">
+                      <UnderlineIcon className="w-5 h-5" />
+                    </Button>
+                    <Button variant="outline" size="icon" className="w-11 h-11">
+                      <AlignLeftIcon className="w-5 h-5" />
+                    </Button>
+                  </div>
+                  <Select defaultValue="normal">
+                    <SelectTrigger className="w-[180px] h-11">
+                      <SelectValue placeholder="Font Style" />
+                    </SelectTrigger>
+                    <SelectContent>
+                      <SelectItem value="normal">Normal</SelectItem>
+                      <SelectItem value="italic">Italic</SelectItem>
+                      <SelectItem value="oblique">Oblique</SelectItem>
+                    </SelectContent>
+                  </Select>
                 </div>
               </CardContent>
             </Card>
