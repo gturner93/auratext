@@ -67,6 +67,6 @@ app.use((req, res, next) => {
   }
 
   server.listen(listenOpts, () => {
-    log(`serving on port ${port}`);
+    log(`The server is running on http://localhost:${port}`);
   });
 })();
